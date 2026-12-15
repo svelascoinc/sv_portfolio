@@ -15,12 +15,12 @@ export const portfolioData = {
   about: {
     title: { es: 'Sobre Mí', en: 'About Me' },
     p1: {
-      es: 'Vengo del QA Automation, pero llevo años construyendo hacia DevOps, no solo usando las herramientas, sino siendo dueño de ellas. En IXComercio diseñé pipelines CI/CD en GitLab, gestioné despliegues en AKS, integré herramientas de seguridad y establecí un proceso semanal de Chaos Engineering con Chaos Mesh para estresar microservicios en Dev y UAT.',
-      en: "I come from QA Automation, but I've spent years building toward DevOps, not just using the tools but owning them. At IXComercio I designed GitLab CI/CD pipelines, managed AKS deployments, integrated security tooling and set up a weekly Chaos Engineering process with Chaos Mesh to stress microservices in Dev and UAT."
+      es: 'Llevo años desarrollando mi perfil de automatización y, durante todo ese tiempo, integrándolo con DevOps: no solo uso las herramientas, me hago dueño de ellas. En IXComercio diseñé pipelines CI/CD en GitLab, gestioné despliegues en AKS, integré herramientas de seguridad y establecí un proceso semanal de Chaos Engineering con Chaos Mesh para estresar microservicios en Dev y UAT.',
+      en: "For years I've been growing my automation profile and integrating it with DevOps the whole way: I don't just use the tools, I own them. At IXComercio I designed GitLab CI/CD pipelines, managed AKS deployments, integrated security tooling and set up a weekly Chaos Engineering process with Chaos Mesh to stress microservices in Dev and UAT."
     },
     p2: {
-      es: 'Hoy, como QA Senior Engineer en Falabella, trabajo en automatización E2E web con Playwright y móvil con Maestro para cajas de autoatención en varios países, y sigo desarrollando con IA una herramienta de QA a la medida del equipo de desarrollo. Certificado Microsoft DevOps Engineer Expert y Azure Administrator Associate. Sigo profundizando en Kubernetes, pero traigo algo que la mayoría de perfiles DevOps no tiene: sé exactamente dónde falla el software, y diseño los pipelines con eso en mente desde el primer día.',
-      en: "Today, as a QA Senior Engineer at Falabella, I work on web E2E automation with Playwright and mobile automation with Maestro for self-checkout registers across several countries, and I keep building, with AI, a QA tool tailored to the development team. Microsoft Certified DevOps Engineer Expert and Azure Administrator Associate. I keep going deeper into Kubernetes, but I bring something most DevOps profiles don't: I know exactly where software breaks, and I design pipelines with that in mind from day one."
+      es: 'Hoy, como QA Senior Engineer en Falabella, trabajo en automatización E2E web con Playwright y móvil con Maestro para cajas de autoatención en varios países. Además soy uno de los desarrolladores activos de la app interna de automatización de la empresa: no la creé, pero construyo en ella pruebas y también funcionalidades nuevas, con IA como parte del trabajo diario. Certificado Microsoft DevOps Engineer Expert y Azure Administrator Associate. Sigo profundizando en Kubernetes, pero traigo algo que la mayoría de perfiles DevOps no tiene: sé exactamente dónde falla el software, y diseño los pipelines con eso en mente desde el primer día.',
+      en: "Today, as a QA Senior Engineer at Falabella, I work on web E2E automation with Playwright and mobile automation with Maestro for self-checkout registers across several countries, I'm also one of the active developers of the company's internal automation app: I didn't create it, but I build both tests and new features in it, with AI as part of my daily work. Microsoft Certified DevOps Engineer Expert and Azure Administrator Associate. I keep going deeper into Kubernetes, but I bring something most DevOps profiles don't: I know exactly where software breaks, and I design pipelines with that in mind from day one."
     }
   },
   highlights: [
@@ -52,16 +52,16 @@ export const portfolioData = {
         icon: 'mobile',
         title: { es: 'Automatización móvil', en: 'Mobile automation' },
         text: {
-          es: 'Maestro en Android, integrado a la misma herramienta: un solo lugar para ver la calidad web y móvil.',
-          en: 'Maestro on Android, built into the same tool: one place to see web and mobile quality.'
+          es: 'Maestro en Android, integrado a la app de automatización: un solo lugar para ver la calidad web y móvil.',
+          en: 'Maestro on Android, built into the automation app: one place to see web and mobile quality.'
         }
       },
       {
         icon: 'ai',
         title: { es: 'IA aplicada a la calidad', en: 'AI applied to quality' },
         text: {
-          es: 'Una herramienta de QA a la medida que crece con IA según lo que necesita el equipo de desarrollo.',
-          en: 'A custom QA tool that grows with AI around what the development team needs.'
+          es: 'Desarrollo pruebas y funcionalidades en la app de automatización de la empresa, usando IA en el día a día.',
+          en: 'I build tests and features in the company\'s automation app, using AI day to day.'
         }
       },
       {
@@ -82,10 +82,10 @@ export const portfolioData = {
     },
     items: [
       {
-        title: { es: 'Herramienta de QA que evoluciona con IA', en: 'A QA tool that evolves with AI' },
+        title: { es: 'Desarrollo activo de la app de automatización', en: 'Active development of the automation app' },
         text: {
-          es: 'En Falabella sigo desarrollando una herramienta de automatización a la medida. Con IA convierto las necesidades del equipo de desarrollo en nuevas pruebas y funciones en menos tiempo.',
-          en: 'At Falabella I keep developing a custom automation tool. With AI I turn the development team\'s needs into new tests and features in less time.'
+          es: 'En Falabella soy uno de los desarrolladores activos de la app interna de automatización. Con IA convierto las necesidades del equipo de desarrollo en nuevas pruebas y funcionalidades en menos tiempo.',
+          en: 'At Falabella I\'m one of the active developers of the internal automation app. With AI I turn the development team\'s needs into new tests and features in less time.'
         }
       },
       {
@@ -127,13 +127,13 @@ export const portfolioData = {
         es: [
           'Contratado directamente por Falabella tras mi etapa como consultor en el mismo equipo.',
           'Automatización E2E con Playwright para cajas de autoatención en Chile, Perú y Colombia.',
-          'Sigo desarrollando una herramienta de QA a la medida, que crece según lo que necesita el equipo de desarrollo, usando IA para diseñar, escribir y mantener automatizaciones más rápido.',
+          'Soy uno de los desarrolladores activos de la app interna de automatización de la empresa (no su creador): desarrollo pruebas y también funcionalidades nuevas, usando IA para diseñarlas, escribirlas y mantenerlas más rápido.',
           'Automatización móvil con Maestro en Android, con resultados en los mismos dashboards y reportes que la suite web.'
         ],
         en: [
           'Hired directly by Falabella after my time as a consultant on the same team.',
           'E2E automation with Playwright for self-checkout registers in Chile, Peru and Colombia.',
-          'Keep building a custom QA tool that grows with what the development team needs, using AI to design, write and maintain automation faster.',
+          'One of the active developers of the company\'s internal automation app (not its creator): I build tests and also new features, using AI to design, write and maintain them faster.',
           'Mobile automation with Maestro on Android, reporting into the same dashboards and reports as the web suite.'
         ]
       }
@@ -145,14 +145,16 @@ export const portfolioData = {
       description: {
         es: [
           'Construí el estándar de automatización QA para cajas de autoatención, una unidad cuyos releases se extendían por meses por acumulación de defectos.',
+          'Partimos automatizando con Cypress; cuando la empresa habilitó su app interna de automatización, pasé a desarrollar en ella pruebas y funcionalidades.',
           'Desarrollé automatización E2E con Playwright para Falabella Chile, extendida a Sodimac y Tottus en Chile, Perú y Colombia.',
-          'Integré Maestro para automatizar pruebas móviles en Android dentro de la misma herramienta de Playwright: los resultados llegan a los mismos dashboards y reportes, con una vista centralizada de la calidad web y móvil.',
+          'Integré Maestro para automatizar pruebas móviles en Android dentro de la app de automatización: los resultados llegan a los mismos dashboards y reportes, con una vista centralizada de la calidad web y móvil.',
           'Implementé pruebas de carga con K6 para medir tiempos de respuesta de las cajas en tienda durante salidas a producción.'
         ],
         en: [
           'Built the QA automation standard for self-checkout registers, a unit whose releases used to stretch for months due to accumulated defects.',
+          'We started automating with Cypress; when the company enabled its internal automation app, I moved to building tests and features in it.',
           'Developed E2E automation with Playwright for Falabella Chile, extended to Sodimac and Tottus in Chile, Peru and Colombia.',
-          'Integrated Maestro for Android mobile test automation inside the same Playwright-based tool: results land in the same dashboards and reports, giving one central view of web and mobile quality.',
+          'Integrated Maestro for Android mobile test automation inside the automation app: results land in the same dashboards and reports, giving one central view of web and mobile quality.',
           'Implemented K6 load tests to measure in-store register response times during production releases.'
         ]
       }
@@ -311,17 +313,17 @@ export const portfolioData = {
         title: { es: 'Pruebas móviles Android con Maestro', en: 'Android Mobile Testing with Maestro' },
         category: 'QA / Mobile',
         description: {
-          es: 'Sumé Maestro a la herramienta de automatización para cubrir la app Android: los flujos móviles se ejecutan junto a los web y sus resultados llegan a los mismos dashboards y reportes. Así el equipo ve la calidad web y móvil en un solo lugar.',
-          en: 'Added Maestro to the automation tool to cover the Android app: mobile flows run alongside the web ones and their results land in the same dashboards and reports, so the team sees web and mobile quality in one place.'
+          es: 'Sumé Maestro a la app de automatización para cubrir la app Android: los flujos móviles se ejecutan junto a los web y sus resultados llegan a los mismos dashboards y reportes. Así el equipo ve la calidad web y móvil en un solo lugar.',
+          en: 'Added Maestro to the automation app to cover the Android app: mobile flows run alongside the web ones and their results land in the same dashboards and reports, so the team sees web and mobile quality in one place.'
         },
         tags: ['Maestro', 'Android', 'Dashboards']
       },
       {
-        title: { es: 'Herramienta de QA a la medida, construida con IA', en: 'Custom QA tool, built with AI' },
+        title: { es: 'App de automatización de la empresa: desarrollo activo con IA', en: 'Company automation app: active development with AI' },
         category: 'AI / QA',
         description: {
-          es: 'Herramienta interna que sigo desarrollando según lo que pide el equipo de desarrollo. Uso IA para escribir y mantener automatizaciones, y estoy construyendo un diagnóstico que, cuando una prueba falla, sugiere en qué servicio puede estar la causa, con un flujo que funciona con distintos modelos (Claude o ChatGPT).',
-          en: 'Internal tool I keep developing around what the development team asks for. I use AI to write and maintain automation, and I am building a diagnosis step that, when a test fails, suggests which service may be the cause, with a flow that works across models (Claude or ChatGPT).'
+          es: 'Soy uno de los desarrolladores activos de la app interna de automatización (no su creador). Construyo pruebas y funcionalidades nuevas según lo que pide el equipo de desarrollo, uso IA para escribir y mantener automatizaciones, y estoy construyendo un diagnóstico que, cuando una prueba falla, sugiere en qué servicio puede estar la causa, con un flujo que funciona con distintos modelos (Claude o ChatGPT).',
+          en: 'I\'m one of the active developers of the internal automation app (not its creator). I build tests and new features around what the development team asks for, use AI to write and maintain automation, and I am building a diagnosis step that, when a test fails, suggests which service may be the cause, with a flow that works across models (Claude or ChatGPT).'
         },
         tags: ['IA', 'Playwright', 'Claude', 'ChatGPT']
       },
