@@ -1,4 +1,3 @@
-export const LANGUAGE_DETECTION_API = 'https://ip-api.com/json/?fields=countryCode,continentCode';
 
 export const PDF_OPTIONS = {
   scale: 2,

@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Pruebas y Lighthouse
+playwright-report
+test-results
+.lighthouseci

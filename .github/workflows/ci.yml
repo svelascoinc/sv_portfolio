@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    name: Build, pruebas y Lighthouse
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      # Las herramientas de prueba se instalan solo en CI para no tocar package-lock.json todavía.
+      - name: Instalar herramientas de prueba
+        run: |
+          npm install --no-save @playwright/test@^1 @axe-core/playwright@^4 @lhci/cli
+          npx playwright install --with-deps chromium
+
+      - name: Pruebas de humo y accesibilidad (Playwright + axe)
+        run: npx playwright test
+
+      - name: Reporte de Playwright
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: playwright-report/
+          retention-days: 14
+
+      - name: Lighthouse CI
+        run: npx lhci autorun

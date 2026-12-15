@@ -2,7 +2,7 @@ import { useEffect, useCallback } from 'react';
 import { useLocalStorage } from './useLocalStorage';
 
 export const useTheme = () => {
-  const [isDarkMode, setIsDarkMode] = useLocalStorage('portfolio-theme', false);
+  const [isDarkMode, setIsDarkMode] = useLocalStorage('portfolio-theme', true);
 
   useEffect(() => {
     const root = document.documentElement;

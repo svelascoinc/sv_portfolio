@@ -2,6 +2,10 @@
 
 **Interactive professional portfolio developed in React with advanced functionalities**
 
+[![CI](https://github.com/svelascoinc/sv_portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/svelascoinc/sv_portfolio/actions/workflows/ci.yml)
+
+**Quality pipeline**: every change is built and tested with Playwright, axe and Lighthouse CI. Guía en español: [docs/guia-ci.md](docs/guia-ci.md).
+
 [![React](https://img.shields.io/badge/React-18.2.0-blue.svg)](https://reactjs.org/)
 [![Vite](https://img.shields.io/badge/Vite-4.5.0-646CFF.svg)](https://vitejs.dev/)
 [![TailwindCSS](https://img.shields.io/badge/Tailwind-3.3.7-38B2AC.svg)](https://tailwindcss.com/)
