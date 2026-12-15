@@ -19,9 +19,97 @@ export const portfolioData = {
       en: "I come from QA Automation, but I've spent years building toward DevOps, not just using the tools but owning them. At IXComercio I designed GitLab CI/CD pipelines, managed AKS deployments, integrated security tooling and set up a weekly Chaos Engineering process with Chaos Mesh to stress microservices in Dev and UAT."
     },
     p2: {
-      es: 'Hoy, como QA Senior Engineer en Falabella, trabajo en automatización E2E con Playwright para cajas de autoatención en varios países. Certificado Microsoft DevOps Engineer Expert y Azure Administrator Associate. Sigo profundizando en Kubernetes, pero traigo algo que la mayoría de perfiles DevOps no tiene: sé exactamente dónde falla el software, y diseño los pipelines con eso en mente desde el primer día.',
-      en: "Today, as a QA Senior Engineer at Falabella, I work on E2E automation with Playwright for self-checkout registers across several countries. Microsoft Certified DevOps Engineer Expert and Azure Administrator Associate. I keep going deeper into Kubernetes, but I bring something most DevOps profiles don't: I know exactly where software breaks, and I design pipelines with that in mind from day one."
+      es: 'Hoy, como QA Senior Engineer en Falabella, trabajo en automatización E2E web con Playwright y móvil con Maestro para cajas de autoatención en varios países, y sigo desarrollando con IA una herramienta de QA a la medida del equipo de desarrollo. Certificado Microsoft DevOps Engineer Expert y Azure Administrator Associate. Sigo profundizando en Kubernetes, pero traigo algo que la mayoría de perfiles DevOps no tiene: sé exactamente dónde falla el software, y diseño los pipelines con eso en mente desde el primer día.',
+      en: "Today, as a QA Senior Engineer at Falabella, I work on web E2E automation with Playwright and mobile automation with Maestro for self-checkout registers across several countries, and I keep building, with AI, a QA tool tailored to the development team. Microsoft Certified DevOps Engineer Expert and Azure Administrator Associate. I keep going deeper into Kubernetes, but I bring something most DevOps profiles don't: I know exactly where software breaks, and I design pipelines with that in mind from day one."
     }
+  },
+  highlights: [
+    { value: '10+', label: { es: 'años en QA', en: 'years in QA' } },
+    { value: '3', label: { es: 'países con E2E', en: 'countries with E2E' } },
+    { value: 'Web + Mobile', label: { es: 'Playwright y Maestro', en: 'Playwright and Maestro' } },
+    { value: 'Azure', label: { es: 'DevOps Engineer Expert', en: 'DevOps Engineer Expert' } }
+  ],
+  pipeline: [
+    { es: 'Build', en: 'Build' },
+    { es: 'Pruebas E2E web y móvil', en: 'Web & mobile E2E tests' },
+    { es: 'Seguridad (Trivy, Semgrep)', en: 'Security (Trivy, Semgrep)' },
+    { es: 'Rendimiento (K6)', en: 'Performance (K6)' },
+    { es: 'Chaos Engineering', en: 'Chaos Engineering' },
+    { es: 'Deploy', en: 'Deploy' }
+  ],
+  focus: {
+    title: { es: 'Qué hago', en: 'What I do' },
+    items: [
+      {
+        icon: 'web',
+        title: { es: 'Automatización E2E web', en: 'Web E2E automation' },
+        text: {
+          es: 'Playwright para cajas de autoatención en Chile, Perú y Colombia, comparando dos versiones de la app con las mismas pruebas.',
+          en: 'Playwright for self-checkout registers in Chile, Peru and Colombia, comparing two versions of the app with the same tests.'
+        }
+      },
+      {
+        icon: 'mobile',
+        title: { es: 'Automatización móvil', en: 'Mobile automation' },
+        text: {
+          es: 'Maestro en Android, integrado a la misma herramienta: un solo lugar para ver la calidad web y móvil.',
+          en: 'Maestro on Android, built into the same tool: one place to see web and mobile quality.'
+        }
+      },
+      {
+        icon: 'ai',
+        title: { es: 'IA aplicada a la calidad', en: 'AI applied to quality' },
+        text: {
+          es: 'Una herramienta de QA a la medida que crece con IA según lo que necesita el equipo de desarrollo.',
+          en: 'A custom QA tool that grows with AI around what the development team needs.'
+        }
+      },
+      {
+        icon: 'pipeline',
+        title: { es: 'DevOps y resiliencia', en: 'DevOps and resilience' },
+        text: {
+          es: 'Pipelines CI/CD, Kubernetes, seguridad en el pipeline y Chaos Engineering semanal.',
+          en: 'CI/CD pipelines, Kubernetes, security in the pipeline and weekly Chaos Engineering.'
+        }
+      }
+    ]
+  },
+  ai: {
+    title: { es: 'IA en mi trabajo', en: 'AI in my work' },
+    intro: {
+      es: 'No uso la IA como un extra: es parte de cómo construyo y mantengo la calidad, y de cómo sigo aprendiendo.',
+      en: "AI isn't an add-on for me: it's part of how I build and maintain quality, and how I keep learning."
+    },
+    items: [
+      {
+        title: { es: 'Herramienta de QA que evoluciona con IA', en: 'A QA tool that evolves with AI' },
+        text: {
+          es: 'En Falabella sigo desarrollando una herramienta de automatización a la medida. Con IA convierto las necesidades del equipo de desarrollo en nuevas pruebas y funciones en menos tiempo.',
+          en: 'At Falabella I keep developing a custom automation tool. With AI I turn the development team\'s needs into new tests and features in less time.'
+        }
+      },
+      {
+        title: { es: 'Diagnóstico de fallas asistido', en: 'Assisted failure diagnosis' },
+        text: {
+          es: 'Estoy construyendo un enfoque que, cuando una automatización falla, sugiere en qué servicio o integración puede estar la causa, a partir de un mapa de dependencias. El flujo no depende de un solo modelo: funciona con Claude o ChatGPT.',
+          en: "I'm building an approach that, when an automation fails, suggests which service or integration may be the cause, based on a dependency map. The flow doesn't depend on one model: it works with Claude or ChatGPT."
+        }
+      },
+      {
+        title: { es: 'Pruebas unitarias generadas con LLM', en: 'LLM-generated unit tests' },
+        text: {
+          es: 'POC con Keploy y Azure AI Foundry: un script lee la cobertura configurada en Jest y pide al modelo las pruebas unitarias que faltan.',
+          en: 'POC with Keploy and Azure AI Foundry: a script reads the coverage configured in Jest and asks the model for the missing unit tests.'
+        }
+      },
+      {
+        title: { es: 'IA para aprender y documentar', en: 'AI to learn and document' },
+        text: {
+          es: 'Uso asistentes de IA a diario para depurar, documentar y aprender nuevas herramientas de DevOps con práctica guiada.',
+          en: 'I use AI assistants daily to debug, document and learn new DevOps tools through guided practice.'
+        }
+      }
+    ]
   },
   resume: {
     title: { es: 'Resumen Profesional', en: 'Professional Summary' },
@@ -38,11 +126,15 @@ export const portfolioData = {
       description: {
         es: [
           'Contratado directamente por Falabella tras mi etapa como consultor en el mismo equipo.',
-          'Automatización E2E con Playwright para cajas de autoatención en Chile, Perú y Colombia.'
+          'Automatización E2E con Playwright para cajas de autoatención en Chile, Perú y Colombia.',
+          'Sigo desarrollando una herramienta de QA a la medida, que crece según lo que necesita el equipo de desarrollo, usando IA para diseñar, escribir y mantener automatizaciones más rápido.',
+          'Automatización móvil con Maestro en Android, con resultados en los mismos dashboards y reportes que la suite web.'
         ],
         en: [
           'Hired directly by Falabella after my time as a consultant on the same team.',
-          'E2E automation with Playwright for self-checkout registers in Chile, Peru and Colombia.'
+          'E2E automation with Playwright for self-checkout registers in Chile, Peru and Colombia.',
+          'Keep building a custom QA tool that grows with what the development team needs, using AI to design, write and maintain automation faster.',
+          'Mobile automation with Maestro on Android, reporting into the same dashboards and reports as the web suite.'
         ]
       }
     },
@@ -54,13 +146,13 @@ export const portfolioData = {
         es: [
           'Construí el estándar de automatización QA para cajas de autoatención, una unidad cuyos releases se extendían por meses por acumulación de defectos.',
           'Desarrollé automatización E2E con Playwright para Falabella Chile, extendida a Sodimac y Tottus en Chile, Perú y Colombia.',
-          'Integré Maestro para automatizar pruebas móviles en Android, con resultados en los mismos dashboards y reportes que la suite de Playwright.',
+          'Integré Maestro para automatizar pruebas móviles en Android dentro de la misma herramienta de Playwright: los resultados llegan a los mismos dashboards y reportes, con una vista centralizada de la calidad web y móvil.',
           'Implementé pruebas de carga con K6 para medir tiempos de respuesta de las cajas en tienda durante salidas a producción.'
         ],
         en: [
           'Built the QA automation standard for self-checkout registers, a unit whose releases used to stretch for months due to accumulated defects.',
           'Developed E2E automation with Playwright for Falabella Chile, extended to Sodimac and Tottus in Chile, Peru and Colombia.',
-          'Integrated Maestro for Android mobile test automation, reporting into the same dashboards as the Playwright suite.',
+          'Integrated Maestro for Android mobile test automation inside the same Playwright-based tool: results land in the same dashboards and reports, giving one central view of web and mobile quality.',
           'Implemented K6 load tests to measure in-store register response times during production releases.'
         ]
       }
@@ -178,6 +270,10 @@ export const portfolioData = {
       items: ['Playwright', 'Maestro', 'K6', 'Cypress', 'Postman/Newman', 'Stryker Mutation', 'Jmeter', 'Selenium Webdriver', 'Nightwatch', 'Katalon', 'Sonarqube', 'Jira'] 
     },
     { 
+      category: { es: 'IA aplicada', en: 'Applied AI' }, 
+      items: ['Claude', 'ChatGPT', 'Azure AI Foundry', 'Keploy', 'LLMs para pruebas'] 
+    },
+    { 
       category: { es: 'Lenguajes & Bases de Datos', en: 'Languages & Databases' }, 
       items: ['JavaScript', 'Python', 'C#', 'Bash', 'SQL','Redis','MongoDB'] 
     },
@@ -208,15 +304,26 @@ export const portfolioData = {
         description: {
           es: 'Automatización E2E con Playwright para cajas de autoatención en retail, ejecutando las mismas pruebas sobre dos versiones de la aplicación y extendida a varios negocios en Chile, Perú y Colombia.',
           en: 'Playwright E2E automation for retail self-checkout registers, running the same tests against two versions of the app and extended to several businesses in Chile, Peru and Colombia.'
-        }
+        },
+        tags: ['Playwright', 'E2E', 'Multi-país']
       },
       {
         title: { es: 'Pruebas móviles Android con Maestro', en: 'Android Mobile Testing with Maestro' },
         category: 'QA / Mobile',
         description: {
-          es: 'Integré Maestro para automatizar pruebas móviles en Android, con resultados en los mismos dashboards y reportes que la automatización web, para una vista única de la calidad.',
-          en: 'Integrated Maestro to automate Android mobile tests, reporting into the same dashboards as the web automation for a single view of quality.'
-        }
+          es: 'Sumé Maestro a la herramienta de automatización para cubrir la app Android: los flujos móviles se ejecutan junto a los web y sus resultados llegan a los mismos dashboards y reportes. Así el equipo ve la calidad web y móvil en un solo lugar.',
+          en: 'Added Maestro to the automation tool to cover the Android app: mobile flows run alongside the web ones and their results land in the same dashboards and reports, so the team sees web and mobile quality in one place.'
+        },
+        tags: ['Maestro', 'Android', 'Dashboards']
+      },
+      {
+        title: { es: 'Herramienta de QA a la medida, construida con IA', en: 'Custom QA tool, built with AI' },
+        category: 'AI / QA',
+        description: {
+          es: 'Herramienta interna que sigo desarrollando según lo que pide el equipo de desarrollo. Uso IA para escribir y mantener automatizaciones, y estoy construyendo un diagnóstico que, cuando una prueba falla, sugiere en qué servicio puede estar la causa, con un flujo que funciona con distintos modelos (Claude o ChatGPT).',
+          en: 'Internal tool I keep developing around what the development team asks for. I use AI to write and maintain automation, and I am building a diagnosis step that, when a test fails, suggests which service may be the cause, with a flow that works across models (Claude or ChatGPT).'
+        },
+        tags: ['IA', 'Playwright', 'Claude', 'ChatGPT']
       },
       {
         title: { es: 'Este portafolio, con su propio pipeline de calidad', en: 'This portfolio, with its own quality pipeline' },
@@ -224,7 +331,8 @@ export const portfolioData = {
         description: {
           es: 'Cada cambio pasa por GitHub Actions: build, pruebas de humo con Playwright, accesibilidad con axe y Lighthouse CI con mínimos de rendimiento, accesibilidad, buenas prácticas y SEO.',
           en: 'Every change goes through GitHub Actions: build, Playwright smoke tests, axe accessibility checks and Lighthouse CI with minimum scores for performance, accessibility, best practices and SEO.'
-        }
+        },
+        tags: ['GitHub Actions', 'Lighthouse', 'axe']
       },
       {
         title: { es: 'Pipeline CI/CD con Pruebas de Mutación', en: 'CI/CD Pipeline with Mutation Testing' },
@@ -268,7 +376,7 @@ export const portfolioData = {
       },
       {
         title: { es: 'Configuración POC de Keploy como agente de IA', en: 'Keploy AI Agent POC Configuration' },
-        category: 'DevOps / SRE',
+        category: 'AI / QA',
         description: {
           es: 'Configuré desde Azure AI Foundry, un LLM de OpenAI para que desde un archivo BASH en proyectos de Node, tomando como referencia la propiedad collectCoverageFrom de un jest.config.js se conectará al LLM y generara Tests Unitarios con la cobertura deseada.',
           en: 'Configured from Azure AI Foundry, an OpenAI LLM so that from a BASH file in Node projects, referencing the collectCoverageFrom property of a jest.config.js, it will connect to the LLM and generate Unit Tests with the desired coverage.'
@@ -282,6 +390,7 @@ export const portfolioData = {
       es: 'Estoy disponible para nuevos proyectos y colaboraciones. Si tienes una idea en la que crees que puedo aportar, no dudes en contactarme.',
       en: "I'm available for new projects and collaborations. If you have an idea where you think I can contribute, don't hesitate to contact me."
     },
-    buttonText: { es: 'Enviar un correo', en: 'Send an Email' }
+    buttonText: { es: 'Enviar un correo', en: 'Send an Email' },
+    cvText: { es: 'Descargar CV', en: 'Download CV' }
   }
 };

@@ -19,6 +19,14 @@ test.describe('Portafolio: pruebas de humo', () => {
     await expect(page.getByRole('heading', { name: aboutTitle })).toBeVisible();
   });
 
+  test('muestra las secciones de IA y de automatización móvil', async ({ page }) => {
+    await page.goto('/');
+    const lang = await page.locator('html').getAttribute('lang');
+    const aiTitle = lang === 'es' ? 'IA en mi trabajo' : 'AI in my work';
+    await expect(page.getByRole('heading', { level: 2, name: aiTitle })).toBeVisible();
+    await expect(page.getByText('Maestro', { exact: false }).first()).toBeAttached();
+  });
+
   test('los enlaces de contacto apuntan al lugar correcto', async ({ page }) => {
     await page.goto('/');
     await expect(page.getByRole('link', { name: 'Visit LinkedIn profile' })).toHaveAttribute('href', /linkedin\.com\/in\/svelascoinc/);
