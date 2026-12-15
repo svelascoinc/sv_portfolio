@@ -30,8 +30,8 @@ function App() {
   return (
     <ErrorBoundary>
       <div className="bg-gray-50 dark:bg-gray-900 text-gray-800 dark:text-gray-200 font-sans transition-colors duration-300">
-        {/* Hidden CV Component for PDF Export */}
-        <div style={{ position: 'absolute', left: '-9999px', top: 0 }}>
+        {/* Hidden CV Component for PDF Export: oculto también para lectores de pantalla y buscadores (evita un segundo h1 y contenido duplicado) */}
+        <div aria-hidden="true" style={{ position: 'absolute', left: '-9999px', top: 0 }}>
           <CVComponentForPDF ref={cvRef} data={portfolioData} language={language} />
         </div>
 
