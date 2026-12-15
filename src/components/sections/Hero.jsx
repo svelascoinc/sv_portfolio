@@ -1,6 +1,6 @@
 import React from 'react';
 import { portfolioData } from '../../data/portfolioData';
-import { MailIcon, LinkedInIcon } from '../common/Icons';
+import { MailIcon, LinkedInIcon, GitHubIcon } from '../common/Icons';
 
 const Hero = React.memo(({ language }) => (
   <section id="home" className="container mx-auto px-6 py-16 md:py-24 lg:py-32">
@@ -11,6 +11,9 @@ const Hero = React.memo(({ language }) => (
         </h1>
         <p className="mt-4 text-lg sm:text-xl md:text-2xl text-blue-600 dark:text-blue-400 font-semibold animate-slide-up">
           {portfolioData.title[language]}
+        </p>
+        <p className="mt-3 text-base sm:text-lg text-gray-700 dark:text-gray-300 animate-slide-up">
+          {portfolioData.tagline[language]}
         </p>
         <div className="mt-6 text-gray-600 dark:text-gray-400 flex items-center justify-center lg:justify-start space-x-4 animate-slide-up">
           <span>📍 {portfolioData.location}</span>
@@ -31,6 +34,15 @@ const Hero = React.memo(({ language }) => (
             aria-label="Visit LinkedIn profile"
           >
             <LinkedInIcon className="w-7 h-7 sm:w-8 sm:h-8"/>
+          </a>
+          <a 
+            href={portfolioData.github} 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            className="text-gray-500 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors transform hover:scale-110"
+            aria-label="Visit GitHub profile"
+          >
+            <GitHubIcon className="w-7 h-7 sm:w-8 sm:h-8"/>
           </a>
         </div>
       </div>
